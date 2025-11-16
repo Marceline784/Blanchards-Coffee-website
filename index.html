@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог крафтової кави</title>
+<meta name="description" content="Найкраща крафтова кава з усього світу.">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap"
+   rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top" id="siteHeader"
+   style="border-bottom:1px solid #e8e8e8;backdrop-filter:blur(8px);">
+   <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero">Blanchard's Coffee</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+         <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+         <ul class="navbar-nav mx-auto" id="mainNavList">
+            <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#catalog">Catalog</a></li>
+            <li class="nav-item"><a class="nav-link" href="#why-blanchards">Why Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+         </ul>
+
+         <div class="d-flex align-items-center gap-3">
+            <a href="#" class="nav-link" aria-label="search"><i class="bi bi-search"></i></a>
+            <a href="#" class="nav-link" aria-label="cart"><i class="bi bi-cart"></i></a>
+            <button class="btn btn-brand-dark rounded-pill px-4" data-bs-toggle="modal" data-bs-target="#authModal">
+               Log in / Sign up
+            </button>
+         </div>
+      </div>
+   </div>
+</nav>
+   <main>
+      <section id="hero" class="hero-section">
+         <div class="container">
+            <div class="row align-items-center g-5">
+               <div class="col-lg-6">
+                  <h1 class="hero-title">Blanchard's Coffee</h1>
+                  <h2 class="hero-subtitle mb-3">An online coffee store</h2>
+                  <p class="lead mb-4">
+                     Straight to your doorstep. We don't roast our beans until we have your order. Every order is
+                     roasted
+                     and shipped the same day.
+                  </p>
+                  <div class="d-flex align-items-center gap-4 mb-5">
+                     <a href="#catalog" class="btn btn-brand-dark rounded-pill px-4 py-2">
+                        Explore our products &rarr;
+                     </a>
+                     <a href="#" class="btn btn-brand-outline rounded-pill px-4 py-2" data-bs-toggle="modal" data-bs-target="#authModal"> Log in / sign up
+                     </a>
+                  </div>
+                  <div class="d-flex gap-5">
+                     <div class="stats-item">
+                        <span class="d-block text-muted">Our products</span>
+                        <span class="fw-bold fs-5">+1000</span>
+                     </div>
+                     <div class="stats-item">
+                        <span class="d-block text-muted">Total sales</span>
+                        <span class="fw-bold fs-5">+340k</span>
+                     </div>
+                     <div class="stats-item">
+                        <span class="d-block text-muted">Total sales</span>
+                        <span class="fw-bold fs-5">+340k</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="col-lg-6">
+                  <img src="img/photo_1.png" alt="Coffee Bag" class="img-fluid hero-image">
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <section class="ticker-section">
+         <div class="ticker-tape">
+            <div class="ticker-content">
+               <span>Blanchard's Coffee</span>
+               <span>Blanchard's Coffee</span>
+               <span>Blanchard's Coffee</span>
+               <span>Blanchard's Coffee</span>
+            </div>
+            <div class="ticker-content" aria-hidden="true">
+               <span>Blanchard's Coffee</span>
+               <span>Blanchard's Coffee</span>
+               <span>Blanchard's Coffee</span>
+               <span>Blanchard's Coffee</span>
+            </div>
+         </div>
+      </section>
+
+      <section id="catalog" class="catalog-section py-5">
+         <div class="container">
+            <div class="catalog-header text-center mb-5">
+               <p class="catalog-subtitle">Discover Quality</p>
+               <h2>Our Coffee Collection</h2>
+               <p class="catalog-description">Handpicked beans from around the world, roasted fresh to order. Each blend tells
+                  a
+                  unique story of flavor and craftsmanship.</p>
+            </div>
+
+            <div id="coffeeCarousel" class="carousel slide" data-bs-ride="carousel">
+
+               <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="0" class="active"
+                     aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                  <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                  <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                  <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                  <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="6" aria-label="Slide 7"></button>
+                  <button type="button" data-bs-target="#coffeeCarousel" data-bs-slide-to="7" aria-label="Slide 8"></button>
+               </div>
+
+               <div class="carousel-inner">
+
+                  <div class="carousel-item active py-4 px-3 px-lg-5">
+                     <div class="coffee-slide-content d-flex flex-column flex-lg-row">
+                        <div class="coffee-image-wrapper">
+                           <img src="img/photo_7.png" alt="Black Dog" class="coffee-image">
+                        </div>
+                        <div class="coffee-info text-center text-lg-start">
+                           <h3 class="coffee-name">Black Dog</h3>
+                           <p class="coffee-price">$16.33</p>
+                           <p class="coffee-description">Named after Richmond's legendary stray. A bold and protective blend
+                              with rich, full-bodied character.</p>
+                           <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                           <div class="d-flex gap-2 flex-wrap justify-content-center justify-content-lg-start">
+                              <button class="btn btn-brand-dark btn-sm" data-bs-toggle="modal" data-bs-target="#quickOrderModal" data-name="Black Dog"
+                                 data-price="16.33" data-image="img/photo_7.png"
+                                 data-desc="Named after Richmond's legendary stray. A bold and protective blend with rich, full-bodied character.">
+                                 Quick Order
+                              </button>
+                           </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="carousel-item py-4 px-3 px-lg-5">
+                     <div class="coffee-slide-content d-flex flex-column flex-lg-row">
+                        <div class="coffee-image-wrapper">
+                           <img src="img/photo_1.png" alt="Blanchard's Blend" class="coffee-image">
+                        </div>
+                        <div class="coffee-info text-center text-lg-start">
+                           <h3 class="coffee-name">Blanchard's Blend</h3>
+                           <p class="coffee-price">$15.23</p>
+                           <p class="coffee-description">The everyperson's coffee. A straightforward medium roast that
+                              fits
+                              most situations and pleases most palates.</p>
+                           <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                              <button class="btn btn-brand-dark btn-sm" data-bs-toggle="modal" data-bs-target="#quickOrderModal"
+                                 data-name="Blanchard's Blend" data-price="15.23" data-image="img/photo_1.png"
+                                 data-desc="The everyperson's coffee. A straightforward medium roast that fits most situations and pleases most palates.">
+                                 Quick Order
+                              </button>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="carousel-item py-4 px-3 px-lg-5">
+                     <div class="coffee-slide-content d-flex flex-column flex-lg-row">
+                        <div class="coffee-image-wrapper">
+                           <img src="img/photo_3.png" alt="Basecamp" class="coffee-image">
+                        </div>
+                        <div class="coffee-info text-center text-lg-start">
+                           <h3 class="coffee-name">Basecamp</h3>
+                           <p class="coffee-price">$15.23</p>
+                           <p class="coffee-description">Your starting point for adventure. An organic blend that's smooth
+                              and
+                              approachable.</p>
+                           <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                           <button class="btn btn-brand-dark btn-sm" data-bs-toggle="modal" data-bs-target="#quickOrderModal" data-name="Basecamp"
+                              data-price="15.23" data-image="img/photo_3.png"
+                              data-desc="Your starting point for adventure. An organic blend that's smooth and approachable.">
+                              Quick Order
+                           </button>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="carousel-item py-4 px-3 px-lg-5">
+                     <div class="coffee-slide-content d-flex flex-column flex-lg-row">
+                        <div class="coffee-image-wrapper">
+                           <img src="img/photo_5.png" alt="Beartrap Espresso" class="coffee-image">
+                        </div>
+                        <div class="coffee-info text-center text-lg-start">
+                           <h3 class="coffee-name">Beartrap Espresso</h3>
+                           <p class="coffee-price">$16.33</p>
+                           <p class="coffee-description">Our signature espresso blend. Elegant and rich with Central &
+                              South
+                              American coffees.</p>
+                           <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                              <button class="btn btn-brand-dark btn-sm" data-bs-toggle="modal" data-bs-target="#quickOrderModal"
+                                 data-name="Beartrap Espresso" data-price="16.33" data-image="img/photo_5.png"
+                                 data-desc="Our signature espresso blend. Elegant and rich with Central & South American coffees.">
+                                 Quick Order
+                              </button>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="carousel-item py-4 px-3 px-lg-5">
+                     <div class="coffee-slide-content d-flex flex-column flex-lg-row">
+                        <div class="coffee-image-wrapper">
+                           <img src="img/photo_4.png" alt="Richmond" class="coffee-image">
+                        </div>
+                        <div class="coffee-info text-center text-lg-start">
+                           <h3 class="coffee-name">Richmond</h3>
+                           <p class="coffee-price">$16.33</p>
+                           <p class="coffee-description">Honoring our hometown. Smooth and creamy with notes of dark
+                              chocolate
+                              and toffee.</p>
+                           <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                              <button class="btn btn-brand-dark btn-sm" data-bs-toggle="modal" data-bs-target="#quickOrderModal" data-name="Richmond"
+                                 data-price="16.33" data-image="img/photo_4.png"
+                                 data-desc="Honoring our hometown. Smooth and creamy with notes of dark chocolate and toffee.">
+                                 Quick Order
+                              </button>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="carousel-item py-4 px-3 px-lg-5">
+                     <div class="coffee-slide-content d-flex flex-column flex-lg-row">
+                        <div class="coffee-image-wrapper">
+                           <img src="img/photo_6.png" alt="Rosedale" class="coffee-image">
+                        </div>
+                        <div class="coffee-info text-center text-lg-start">
+                           <h3 class="coffee-name">Rosedale</h3>
+                           <p class="coffee-price">$16.33</p>
+                           <p class="coffee-description">A refined blend celebrating Richmond's historic neighborhood.
+                              Balanced and sophisticated.</p>
+                           <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                              <button class="btn btn-brand-dark btn-sm" data-bs-toggle="modal" data-bs-target="#quickOrderModal" data-name="Rosedale"
+                                 data-price="16.33" data-image="img/photo_6.png"
+                                 data-desc="A refined blend celebrating Richmond's historic neighborhood. Balanced and sophisticated.">
+                                 Quick Order
+                              </button>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="carousel-item py-4 px-3 px-lg-5">
+                     <div class="coffee-slide-content d-flex flex-column flex-lg-row">
+                        <div class="coffee-image-wrapper">
+                           <img src="img/photo_2.png" alt="Midnight Oil" class="coffee-image">
+                        </div>
+                        <div class="coffee-info text-center text-lg-start">
+                           <h3 class="coffee-name">Midnight Oil</h3>
+                           <p class="coffee-price">$15.23</p>
+                           <p class="coffee-description">For late-night work sessions. A robust, energizing blend that
+                              keeps
+                              you going.</p>
+                           <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                              <button class="btn btn-brand-dark btn-sm" data-bs-toggle="modal" data-bs-target="#quickOrderModal"
+                                 data-name="Midnight Oil" data-price="15.23" data-image="img/photo_2.png"
+                                 data-desc="For late-night work sessions. A robust, energizing blend that keeps you going.">
+                                 Quick Order
+                              </button>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="carousel-item py-4 px-3 px-lg-5">
+                     <div class="coffee-slide-content d-flex flex-column flex-lg-row">
+                        <div class="coffee-image-wrapper">
+                           <img src="img/photo_8.png" alt="Handshake" class="coffee-image">
+                        </div>
+                        <div class="coffee-info text-center text-lg-start">
+                           <h3 class="coffee-name">Handshake</h3>
+                           <p class="coffee-price">$16.33</p>
+                           <p class="coffee-description">A partnership in a cup. Built on trust and quality,
+                              representing our
+                              commitment.</p>
+                           <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                              <button class="btn btn-brand-dark btn-sm" data-bs-toggle="modal" data-bs-target="#quickOrderModal" data-name="Handshake"
+                                 data-price="16.33" data-image="img/photo_8.png"
+                                 data-desc="A partnership in a cup. Built on trust and quality, representing our commitment.">
+                                 Quick Order
+                              </button>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+               </div>
+
+               <button class="carousel-control-prev" type="button" data-bs-target="#coffeeCarousel" data-bs-slide="prev">
+                  <i class="bi bi-chevron-left"></i>
+                  <span class="visually-hidden">Previous</span>
+               </button>
+               <button class="carousel-control-next" type="button" data-bs-target="#coffeeCarousel" data-bs-slide="next">
+                  <i class="bi bi-chevron-right"></i>
+                  <span class="visually-hidden">Next</span>
+               </button>
+            </div>
+
+         </div>
+      </section>
+
+<section id="why-blanchards" class="why-blanchards-section py-5 position-relative">
+   <div class="container">
+      <h2 class="section-title text-center">Why Blanchard's Coffee?</h2>
+
+      <div class="features-layout">
+         <div class="features-side left-side">
+            <div class="feature-item">
+               <div class="feature-content">
+                  <div class="feature-text">
+                     <h3 class="feature-title">Fresh Roast Guarantee</h3>
+                     <p class="feature-description">We don't roast our beans until we have your order. Every order is
+                        roasted and shipped the same day.</p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="feature-item">
+               <div class="feature-content">
+                  <div class="feature-text">
+                     <h3 class="feature-title">Premium Sourcing</h3>
+                     <p class="feature-description">We meticulously select specialty-grade beans from the world's best
+                        farms and co-ops.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="center-image-wrapper">
+            <div class="coffee-bag-container">
+               <img src="img/photo_spill_3.png" alt="Blanchard's Coffee Bag" class="coffee-bag-image">
+            </div>
+         </div>
+
+         <div class="features-side right-side">
+            <div class="feature-item">
+               <div class="feature-content">
+                  <div class="feature-text">
+                     <h3 class="feature-title">Craft & Consistency</h3>
+                     <p class="feature-description">Our expert team ensures every batch meets our high standards for a
+                        perfect cup, every time.</p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="feature-item">
+               <div class="feature-content">
+                  <div class="feature-text">
+                     <h3 class="feature-title">Direct To Your Door</h3>
+                     <p class="feature-description">Experience the peak of flavor with fresh-roasted coffee delivered
+                        straight from our roastery to your home.</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</section>
+
+      <section id="faq" class="faq-section py-5">
+      <div class="container">
+      <div class="row justify-content-center">
+         <div class="col-lg-8 col-xl-7">
+            <h2 class="faq-title text-center mb-5">Frequently Asked Questions</h2>
+
+            <div class="accordion accordion-flush" id="faqAccordion">
+
+               <div class="accordion-item">
+                  <h3 class="accordion-header" id="faq-headingOne">
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faq-collapseOne" aria-expanded="false" aria-controls="faq-collapseOne">
+                        How do you guarantee the coffee is fresh?
+                     </button>
+                  </h3>
+                  <div id="faq-collapseOne" class="accordion-collapse collapse" aria-labelledby="faq-headingOne"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        We don't roast our beans until we have your order. Every order is roasted and
+                        shipped on the same day to ensure maximum freshness and the best possible flavor.
+                     </div>
+                  </div>
+               </div>
+
+               <div class="accordion-item">
+                  <h3 class="accordion-header" id="faq-headingTwo">
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faq-collapseTwo" aria-expanded="false" aria-controls="faq-collapseTwo">
+                        What are my shipping options?
+                     </button>
+                  </h3>
+                  <div id="faq-collapseTwo" class="accordion-collapse collapse" aria-labelledby="faq-headingTwo"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        We offer fast, reliable shipping across the country. Orders placed before 2:00 PM are
+                        typically shipped the same day. Shipping costs are calculated at checkout based on your
+                        location.
+                     </div>
+                  </div>
+               </div>
+
+               <div class="accordion-item">
+                  <h3 class="accordion-header" id="faq-headingThree">
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faq-collapseThree" aria-expanded="false" aria-controls="faq-collapseThree">
+                        Can I order my coffee pre-ground?
+                     </button>
+                  </h3>
+                  <div id="faq-collapseThree" class="accordion-collapse collapse" aria-labelledby="faq-headingThree"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        Absolutely! On each product page, you can select the grind size that fits your brewing
+                        method: from Espresso (fine) to V60, French Press, Moka Pot, or just whole bean.
+                     </div>
+                  </div>
+               </div>
+
+               <div class="accordion-item">
+                  <h3 class="accordion-header" id="faq-headingFour">
+                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faq-collapseFour" aria-expanded="false" aria-controls="faq-collapseFour">
+                        What's the difference between Arabica and Robusta?
+                     </button>
+                  </h3>
+                  <div id="faq-collapseFour" class="accordion-collapse collapse" aria-labelledby="faq-headingFour"
+                     data-bs-parent="#faqAccordion">
+                     <div class="accordion-body">
+                        Arabica beans tend to have a softer, sweeter taste with notes of fruit and berries, along with a
+                        distinct
+                        acidity. Robusta has a stronger, more full-bodied taste with nutty and chocolatey notes, and it
+                        contains
+                        significantly more caffeine.
+                     </div>
+                  </div>
+               </div>
+
+            </div>    
+         </div>
+      </div>
+      <div class="section-divider"></div>
+      </div>
+      </section>
+
+      <section id="testimonials" class="testimonials-section py-5">
+         <div class="container">
+            <div class="testimonials-header text-center mb-5">
+               <p class="testimonials-subtitle">What Our Customers Say</p>
+               <h2>Coffee Stories</h2>
+               <p class="testimonials-description">Real experiences from coffee lovers who've discovered the Blanchard's
+                  difference.</p>
+            </div>
+
+            <div class="testimonials-grid">
+               <div class="testimonial-card card">
+                  <div class="testimonial-content">
+                     <div class="testimonial-rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                     </div>
+                     <p class="testimonial-text">The freshness is unmatched. You can taste the difference in every cup.
+                        Black
+                        Dog has become my morning ritual.</p>
+                  </div>
+                  <div class="testimonial-author">
+                     <div class="author-avatar">SM</div>
+                     <div class="author-info">
+                        <h4 class="author-name">Sarah Mitchell</h4>
+                        <p class="author-location">Richmond, VA</p>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="testimonial-card featured card">
+                  <div class="featured-badge">Top Review</div>
+                  <div class="testimonial-content">
+                     <div class="testimonial-rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                     </div>
+                     <p class="testimonial-text">I've tried countless coffee roasters, but Blanchard's stands apart. The
+                        Beartrap Espresso is absolutely phenomenal. Rich, complex, and perfectly balanced.</p>
+                  </div>
+                  <div class="testimonial-author">
+                     <div class="author-avatar">MJ</div>
+                     <div class="author-info">
+                        <h4 class="author-name">Marcus Johnson</h4>
+                        <p class="author-location">Brooklyn, NY</p>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="testimonial-card card">
+                  <div class="testimonial-content">
+                     <div class="testimonial-rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star"></i>
+                     </div>
+                     <p class="testimonial-text">Good coffee overall. The Blanchard's Blend is solid for everyday
+                        drinking.
+                        Shipping was fast, though I wish the price was a bit lower.</p>
+                  </div>
+                  <div class="testimonial-author">
+                     <div class="author-avatar">ER</div>
+                     <div class="author-info">
+                        <h4 class="author-name">Emily Rodriguez</h4>
+                        <p class="author-location">Austin, TX</p>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="testimonial-card card">
+                  <div class="testimonial-content">
+                     <div class="testimonial-rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                     </div>
+                     <p class="testimonial-text">Blanchard's Blend is my go-to for entertaining. It pleases everyone and
+                        never
+                        disappoints. Quality you can count on.</p>
+                  </div>
+                  <div class="testimonial-author">
+                     <div class="author-avatar">DW</div>
+                     <div class="author-info">
+                        <h4 class="author-name">David Williams</h4>
+                        <p class="author-location">Seattle, WA</p>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="testimonial-card card">
+                  <div class="testimonial-content">
+                     <div class="testimonial-rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star"></i>
+                        <i class="bi bi-star"></i>
+                     </div>
+                     <p class="testimonial-text">Decent coffee but took longer to arrive than expected. The Richmond blend
+                        is
+                        nice but not quite what I was hoping for based on the description.</p>
+                  </div>
+                  <div class="testimonial-author">
+                     <div class="author-avatar">AG</div>
+                     <div class="author-info">
+                        <h4 class="author-name">Amanda Garcia</h4>
+                        <p class="author-location">Portland, OR</p>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="testimonial-card card">
+                  <div class="testimonial-content">
+                     <div class="testimonial-rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                     </div>
+                     <p class="testimonial-text">Midnight Oil lives up to its name. Perfect for late-night work sessions
+                        without
+                        sacrificing flavor for strength.</p>
+                  </div>
+                  <div class="testimonial-author">
+                     <div class="author-avatar">TC</div>
+                     <div class="author-info">
+                        <h4 class="author-name">Thomas Chen</h4>
+                        <p class="author-location">San Francisco, CA</p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+   </main>
+   <footer class="site-footer pt-5 pb-3" id="siteFooter">
+      <div class="container footer-main mb-4">
+         <div class="row g-4 g-lg-5">
+
+            <div class="col-lg-4 col-md-12 footer-col">
+               <a class="navbar-brand footer-brand" href="#hero">Blanchard's Coffee</a>
+               <p class="mt-3">
+                  Our mission: to deliver the freshest specialty-grade coffee
+                  straight from our roastery to your doorstep. Roasted to order, every time.
+               </p>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-sm-6 col-6 footer-col">
+               <h5 class="footer-title">Navigation</h5>
+               <ul class="list-unstyled footer-links">
+                  <li><a href="#hero">Home</a></li>
+                  <li><a href="#why-blanchards">Why Us</a></li>
+                  <li><a href="#faq">FAQ</a></li>
+                  <li><a href="#testimonials">Reviews</a></li>
+               </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 col-6 footer-col">
+               <h5 class="footer-title">Shop</h5>
+               <ul class="list-unstyled footer-links">
+                  <li><a href="#catalog">Coffee Catalog</a></li>
+                  <li><a href="#">My Account</a></li>
+                  <li><a href="#">Shipping & Returns</a></li>
+                  <li><a href="#">Privacy Policy</a></li>
+               </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-4 footer-col">
+               <h5 class="footer-title">Contact Us</h5>
+               <ul class="list-unstyled footer-contact">
+                  <li><i class="bi bi-geo-alt-fill me-2"></i>123 Coffee St, Richmond, VA 23220</li>
+                  <li><i class="bi bi-telephone-fill me-2"></i>+1 (804) 555-0123</li>
+                  <li><i class="bi bi-envelope-fill me-2"></i>support@blanchardscoffee.com</li>
+               </ul>
+            </div>
+         </div>
+      </div>
+
+      <div class="footer-bottom pt-3 mt-4">
+         <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-2 mb-md-0">
+               © 2025 Blanchard's Coffee. All rights reserved.
+            </p>
+            <div class="social-icons d-flex gap-3">
+               <a href="#" class="social-link" aria-label="facebook"><i class="bi bi-facebook"></i></a>
+               <a href="#" class="social-link" aria-label="instagram"><i class="bi bi-instagram"></i></a>
+               <a href="#" class="social-link" aria-label="twitter"><i class="bi bi-twitter"></i></a>
+               <a href="#" class="social-link" aria-label="youtube"><i class="bi bi-youtube"></i></a>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+   <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+         <div class="modal-content">
+            <div class="modal-header-custom">
+               <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+                  <i class="bi bi-x-lg"></i>
+               </button>
+
+               <ul class="nav nav-tabs modal-nav-tabs" id="authTabs" role="tablist">
+                  <li class="nav-item" role="presentation">
+                     <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login-tab-pane"
+                        type="button" role="tab" aria-controls="login-tab-pane" aria-selected="true">
+                        Log In
+                     </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                     <button class="nav-link" id="signup-tab" data-bs-toggle="tab" data-bs-target="#signup-tab-pane"
+                        type="button" role="tab" aria-controls="signup-tab-pane" aria-selected="false">
+                        Sign Up
+                     </button>
+                  </li>
+               </ul>
+            </div>
+
+            <div class="modal-body">
+               <div class="tab-content" id="authTabsContent">
+
+                  <div class="tab-pane fade show active" id="login-tab-pane" role="tabpanel" aria-labelledby="login-tab"
+                     tabindex="0">
+                     <form class="auth-form">
+                        <div class="form-floating mb-3">
+                           <input type="email" class="form-control" id="loginEmail" placeholder="name@example.com"
+                              required>
+                           <label for="loginEmail">Email address</label>
+                        </div>
+                        <div class="form-floating mb-4">
+                           <input type="password" class="form-control" id="loginPassword" placeholder="Password" required>
+                           <label for="loginPassword">Password</label>
+                        </div>
+                        <button type="submit" class="btn btn-brand-dark w-100 btn-lg">Log In</button>
+                        <a href="#" class="form-link">Forgot password?</a>
+                     </form>
+                  </div>
+
+                  <div class="tab-pane fade" id="signup-tab-pane" role="tabpanel" aria-labelledby="signup-tab"
+                     tabindex="0">
+                     <form class="auth-form">
+                        <div class="form-floating mb-3">
+                           <input type="text" class="form-control" id="signupName" placeholder="Your Name" required>
+                           <label for="signupName">Full Name</label>
+                        </div>
+                        <div class="form-floating mb-3">
+                           <input type="email" class="form-control" id="signupEmail" placeholder="name@example.com"
+                              required>
+                           <label for="signupEmail">Email address</label>
+                        </div>
+                        <div class="form-floating mb-4">
+                           <input type="password" class="form-control" id="signupPassword" placeholder="Password" required>
+                           <label for="signupPassword">Create Password</label>
+                        </div>
+                        <button type="submit" class="btn btn-brand-dark w-100 btn-lg">Create Account</button>
+                     </form>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- Quick Order Modal -->
+   <div class="modal fade" id="quickOrderModal" tabindex="-1" aria-labelledby="quickOrderLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+         <div class="modal-content">
+            <div class="modal-header">
+               <h5 class="modal-title" id="quickOrderLabel">Quick Order</h5>
+               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+               <div class="row mb-4 pb-3" style="border-bottom: 1px solid #e8e8e8;">
+                  <div class="col-md-4">
+                     <img src="img/photo_1.png" alt="Coffee" class="img-fluid rounded" id="orderProductImage">
+                  </div>
+                  <div class="col-md-8">
+                     <h4 id="orderProductName">Blanchard's Blend</h4>
+                     <p class="fs-4 fw-bold" style="color: #9d7a54;" id="orderProductPrice">$15.23</p>
+                     <p class="text-muted" id="orderProductDesc">Product description</p>
+                  </div>
+               </div>
+   
+               <form id="quickOrderForm">
+                  <div class="row g-3">
+                     <div class="col-md-6">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" required>
+                     </div>
+                     <div class="col-md-6">
+                        <label class="form-label">Phone</label>
+                        <input type="tel" class="form-control" required>
+                     </div>
+                     <div class="col-12">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" required>
+                     </div>
+                     <div class="col-md-6">
+                        <label class="form-label">Grind Size</label>
+                        <select class="form-select">
+                           <option>Whole Bean</option>
+                           <option>Espresso (Fine)</option>
+                           <option>Pour Over (Medium)</option>
+                           <option>French Press (Coarse)</option>
+                        </select>
+                     </div>
+                     <div class="col-md-6">
+                        <label class="form-label">Quantity</label>
+                        <div class="d-flex align-items-center gap-2">
+                           <button type="button" class="btn btn-outline-secondary" onclick="changeQuantity(-1)">-</button>
+                           <input type="number" class="form-control text-center" id="quantity" value="1" min="1"
+                              style="width: 80px;">
+                           <button type="button" class="btn btn-outline-secondary" onclick="changeQuantity(1)">+</button>
+                        </div>
+                     </div>
+                     <div class="col-12">
+                        <label class="form-label">Delivery Address</label>
+                        <textarea class="form-control" rows="2" required></textarea>
+                     </div>
+                  </div>
+   
+                  <div class="mt-4 p-3 rounded" style="background: rgba(184, 149, 109, 0.1);">
+                     <div class="d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0">Total:</h5>
+                        <span class="fs-3 fw-bold" style="color: #9d7a54;" id="totalPrice">$15.23</span>
+                     </div>
+                  </div>
+   
+                  <button type="submit" class="btn btn-brand-dark w-100 mt-3 py-3">
+                     Confirm Order
+                  </button>
+               </form>
+            </div>
+         </div>
+      </div>
+   </div>
+<script>
+   // Open Quick Order Modal with product data
+   document.addEventListener('DOMContentLoaded', function () {
+      const quickOrderModal = document.getElementById('quickOrderModal');
+
+      quickOrderModal.addEventListener('show.bs.modal', function (event) {
+         const button = event.relatedTarget;
+         const name = button.getAttribute('data-name');
+         const price = button.getAttribute('data-price');
+         const image = button.getAttribute('data-image');
+         const desc = button.getAttribute('data-desc');
+
+         document.getElementById('orderProductName').textContent = name;
+         document.getElementById('orderProductPrice').textContent = '$' + price;
+         document.getElementById('orderProductImage').src = image;
+         document.getElementById('orderProductDesc').textContent = desc;
+         document.getElementById('totalPrice').textContent = '$' + price;
+         document.getElementById('quantity').value = 1;
+      });
+   });
+
+   function changeQuantity(change) {
+      const input = document.getElementById('quantity');
+      let value = parseInt(input.value) + change;
+      if (value < 1) value = 1;
+      input.value = value;
+      updateTotal();
+   }
+
+   function updateTotal() {
+      const quantity = parseInt(document.getElementById('quantity').value);
+      const priceText = document.getElementById('orderProductPrice').textContent;
+      const price = parseFloat(priceText.replace('$', ''));
+      const total = (price * quantity).toFixed(2);
+      document.getElementById('totalPrice').textContent = '$' + total;
+   }
+
+   document.getElementById('quantity').addEventListener('input', updateTotal);
+</script>
+<script>
+   document.addEventListener('DOMContentLoaded', function () {
+      const navLinks = document.querySelectorAll('#mainNav .nav-link');
+      const navCollapse = document.getElementById('mainNav');
+      const bsCollapse = new bootstrap.Collapse(navCollapse, { toggle: false });
+
+      navLinks.forEach(link => {
+         link.addEventListener('click', function () {
+            if (navCollapse.classList.contains('show')) {
+               bsCollapse.hide();
+            }
+         });
+      });
+   });
+</script>
+</body>
+</html>
